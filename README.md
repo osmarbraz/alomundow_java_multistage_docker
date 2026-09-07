@@ -1,26 +1,26 @@
 # Alomundo Java WEB com Docker Multi-stage Build
 
-Aplicação **Alomundo WEB** desenvolvida em **Java** e executada em um container Docker Multi-stage Build.
+AplicaÃ§Ã£o **Alomundo WEB** desenvolvida em **Java** e executada em um container Docker Multi-stage Build.
 
 ## Sobre o projeto
 
  - O projeto foi desenvolvido utilizando o **NetBeans**.
  - O nome do projeto deve ser **alomundow_java_docker**.
  - Utiliza o **Java 8**.
- - Utiliza o **Apache Tomcat 9** como servidor de aplicações Web.
- - Utiliza o **Apache Maven** para automatizar o processo de construção da aplicação.
- - A aplicação é empacotada no formato **WAR (Web Application Archive)**.
- - Utiliza múltiplas etapas de construção (**multi-stage build**) para compilar o código-fonte em uma etapa e executar a aplicação em outra.
- - A **etapa de compilação** contém as ferramentas e dependências necessárias para gerar a aplicação, enquanto a **etapa final** utiliza apenas os arquivos necessários para sua execução.
- - Dessa forma, é possível criar imagens menores, mais leves e com menos dependências, mantendo o ambiente de execução separado do ambiente de compilação.
+ - Utiliza o **Apache Tomcat 9** como servidor de aplicaÃ§Ãµes Web.
+ - Utiliza o **Apache Maven** para automatizar o processo de construÃ§Ã£o da aplicaÃ§Ã£o.
+ - A aplicaÃ§Ã£o Ã© empacotada no formato **WAR (Web Application Archive)**.
+ - Utiliza mÃºltiplas etapas de construÃ§Ã£o (**multi-stage build**) para compilar o cÃ³digo-fonte em uma etapa e executar a aplicaÃ§Ã£o em outra.
+ - A **etapa de compilaÃ§Ã£o** contÃ©m as ferramentas e dependÃªncias necessÃ¡rias para gerar a aplicaÃ§Ã£o, enquanto a **etapa final** utiliza apenas os arquivos necessÃ¡rios para sua execuÃ§Ã£o.
+ - Dessa forma, Ã© possÃ­vel criar imagens menores, mais leves e com menos dependÃªncias, mantendo o ambiente de execuÃ§Ã£o separado do ambiente de compilaÃ§Ã£o.
 
 ## Comandos Docker
  - Utilizar o terminal do Windows Powershel em modo administrador.
 
-### Construir a aplicação
+### Construir a aplicaÃ§Ã£o
  - ```docker build -t alomundow_java_multistage_docker .```
 
-### Rodar a aplicação
+### Rodar a aplicaÃ§Ã£o
  - ```docker run --rm -p 8080:8080 alomundow_java_multistage_docker```
 
 ### Abra o navegador em:
@@ -40,4 +40,4 @@ Aplicação **Alomundo WEB** desenvolvida em **Java** e executada em um container 
 ![Arquitetura](arquitetura.png)
 
 ## Docker Hub
- - https://hub.docker.com/r/osmarbraz/alomundow_java_multistage_docker
+ - https://hub.docker.com/r/osmarbraz/alomundow_java_multistage_docker 
